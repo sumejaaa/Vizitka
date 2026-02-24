@@ -1,0 +1,39 @@
+body {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+display:flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+color:#333
+.kartica{
+background: white;
+padding:30px;
+border-radius: 20px;
+text-align: center;
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+width:280px;
+}
+.avatar{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+border: 3px solid #764ba2;
+}
+.dugme {
+display: block;
+background: #764ba2;
+color: white;
+text-decoration: none;
+padding:12px;
+margin:10px 0;
+border-radius: 8px;
+transition: 0.3s;
+}
+.dugme:hover {
+    background: #667eea;
+    transform: scale(1.05);
+}
+
+}
